@@ -1,0 +1,176 @@
+
+.chat-page{
+  background-color:  rgb(15, 23, 42);
+  width: 420px;
+   display: flex;
+   flex-direction: column;
+   position: relative;
+   border-right-width: 2px;
+   border-right-style: solid;
+   border-right-color: azure;
+  
+  
+}
+.image-icons{
+  height: 55px;
+  width: 55px;
+  border-style: solid;
+ border-color: rgb(34, 197, 94);
+  border-radius: 50px;
+  border-width: 3.5px;
+}
+
+
+.images-picture{
+   height: 55px;
+  width: 55px;
+   border-radius: 50px;
+   margin-left: 10px;
+}
+
+.contacts-header{
+   display: flex;
+   flex-direction: row;
+   height: 80px;
+   padding-left: 14px;
+   justify-content: space-between;
+   color: white;
+   align-items: center;
+}
+
+.pen-sold{
+  width: 40px;
+  height: 40px;
+  background-color: blue;
+  border-radius: 10px;
+  border: none;
+ margin-right: 6px;
+ color: white;
+}
+
+.search-box{
+    background:#1f2937;
+    border-radius:15px;
+    padding:12px;
+    display:flex;
+    align-items:center;
+    margin-bottom:20px;
+    width: 360px;
+}
+
+
+
+.search-box i{
+    color:rgb(115, 117, 113);
+    margin-right:10px;
+}
+
+.search-box input{
+    background:none;
+    border:none;
+    outline:none;
+    color:white;
+    width:100%;
+}
+
+ .stories{
+   display: flex;
+   flex-direction: row;
+   flex-wrap: nowrap;
+   gap: 14px;
+   color: white;
+   margin-bottom: 12px;
+   overflow-x: auto;
+   white-space: nowrap;
+   -webkit-overflow-scrolling: touch;
+   padding-bottom: 8px;
+   scroll-snap-type: x mandatory;
+ }
+
+.stories .story{
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  scroll-snap-align: start;
+  min-width: 84px;
+}
+
+.stories::-webkit-scrollbar{
+  height: 8px;
+}
+.stories::-webkit-scrollbar-thumb{
+  background: rgba(255,255,255,0.12);
+  border-radius: 8px;
+}
+
+
+ .contact-active,
+ .contact {
+   display: flex;
+   position: relative;
+   color: white;
+   flex-direction: row;
+   align-items: center;
+   border-radius: 12px;
+   height: 80px;
+   width: 100%;
+   padding: 0 14px;
+   transition: background-color 0.2s ease, transform 0.2s ease;
+ }
+
+
+ .contact-active {
+   background-color: rgba(59, 130, 246, 0.18);
+ }
+
+
+.contact-info{
+  margin-left: 10px;
+ padding-top: 3px;
+ vertical-align: top;
+}
+
+.contact-info H4{
+  margin-bottom: 0;
+
+}
+.contact-info p{
+  margin-top: 1px;
+}
+
+.time-now{
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.contact{
+    display: flex;
+  position: relative;
+  color: white;
+  flex-direction: row;
+  
+  vertical-align: top;
+  align-items: center;
+  border-radius: 12px;
+  height: 80px;
+}
+
+.contact:hover{
+background-color: blue;
+cursor: pointer;
+ transform: translateX(2px);
+}
+
+.contact-list{
+  display: grid;
+  row-gap: 6px;
+  width: 100%;
+  padding: 0 10px;
+  position: static;
+  right: auto;
+  bottom: auto;
+  top: auto;
+}
